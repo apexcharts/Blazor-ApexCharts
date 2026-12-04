@@ -13,8 +13,11 @@ jobs:
     - name: Setup .NET Core
       uses: actions/setup-dotnet@v3
       with:
-        dotnet-version: 8.0.x
-        
+        # global.json pins the SDK to 10.0.x, which builds the net8.0 docs project.
+        dotnet-version: |
+          8.0.x
+          10.0.x
+
     - name: Publish with dotnet
       run: dotnet publish -c Release -o public -p:GHPages=true 
       working-directory: ./docs/BlazorApexCharts.Docs.Wasm
