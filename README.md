@@ -23,6 +23,9 @@ For Blazor projects running on .NET MAUI.
 dotnet add package Blazor-ApexCharts-MAUI
 ```
 
+Versions after 8.0.0 target .NET 10 MAUI (Android, iOS, Mac Catalyst and Windows). A .NET 9
+MAUI app can stay on 8.0.0, the last version built for .NET 9.
+
 ### ChartService
 ApexChartService is an optional service that will manage global options, set locales, manage charts on the screen.
 Add the chart service to the DI container by using the extension AddApexCharts(). This will add a scoped IApexChartService to the container.

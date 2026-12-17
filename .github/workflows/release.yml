@@ -117,14 +117,12 @@ jobs:
         with:
           persist-credentials: false
 
-      # global.json pins the SDK to 10.0.x, so SDK 10 with its MAUI workload builds the net9
+      # global.json pins the SDK to 10.0.x, so SDK 10 with its MAUI workload builds the net10
       # MAUI targets even when the runner preinstalls a newer SDK. This matches the
       # ".NET Core MAUI" CI workflow.
       - uses: actions/setup-dotnet@v6
         with:
-          dotnet-version: |
-            9.0.x
-            10.0.x
+          dotnet-version: 10.0.x
 
       - name: Install MAUI workload
         run: dotnet workload install maui
