@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "BlazorApexCharts.Docs.Wasm",
   "resources": {
-    "hash": "sha256-t5mZiqrcRsq1pplG4cOBhZBpkXDkUsSG0ZfgAmLywnE=",
+    "hash": "sha256-hyCcMX4pKrw+Thwd5dpl6iTekWzA7SequLmdYYKcOZw=",
     "jsModuleNative": {
       "dotnet.native.js": "sha256-Uc+HxggmSGuU1CkPjbVFhBiqRQ6cUsH1lnQ1keONjkE="
     },
@@ -71,9 +71,9 @@
       "System.wasm": "sha256-zQIVx+IB4lJiYwzlf4XS749XdBt2c7bVDNWS7DOvy04=",
       "netstandard.wasm": "sha256-cMU+1yE+/mCBHN3qXBKF9spUHoJE0UtqU7znA0uXYB8=",
       "System.Private.CoreLib.wasm": "sha256-/heIRnJ4lLaVr3gEOqUSrO+00Byp8vG7W1mfI4gj0a4=",
-      "Blazor-ApexCharts.wasm": "sha256-Wa3rro7gBomODJIygyMYZGY3+zwL6kPtavC8ULwMDMQ=",
-      "BlazorApexCharts.Docs.wasm": "sha256-GlU9Wqc5OlpKKs2rpunKFmhYNszCH6GRC5qcNjMFTmA=",
-      "BlazorApexCharts.Docs.Wasm.wasm": "sha256-dYcG3J7fTjN2qyx416DzSETnaQpKOp9/rkPWQ131SOg="
+      "Blazor-ApexCharts.wasm": "sha256-ByblkSwCzZoti27fg8HfMpiRLhhuuqiSRCUkxOjNHcw=",
+      "BlazorApexCharts.Docs.wasm": "sha256-CSB/hXSX/msPNNgVasQp4jdaR1UImszZOCImRtykGeY=",
+      "BlazorApexCharts.Docs.Wasm.wasm": "sha256-Kq0gLpegQCadhZ7ZkcOdh/QhDxyaVnvZ6MxpR6oq/RA="
     }
   },
   "cacheBootResources": true,
