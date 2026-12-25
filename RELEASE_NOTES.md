@@ -1,6 +1,9 @@
 # Release notes
 
-## Unreleased
+## v8.1.0
+
+Moves `Blazor-ApexCharts-MAUI` to .NET 10. The `Blazor-ApexCharts` library code is the same as in 8.0.0; its
+package only gets the updated README.
 
 ### ⚠️ Blazor-ApexCharts-MAUI targets .NET 10
 
@@ -9,6 +12,15 @@
   Microsoft has ended support for .NET 9 MAUI, and SDK 11 refuses to build its targets (`NETSDK1202`).
 - A .NET 9 MAUI app can stay on 8.0.0, the last version built for .NET 9. To upgrade, move the app to .NET 10 MAUI.
 - `Blazor-ApexCharts` itself is unchanged and still targets `net8.0`, `net9.0` and `net10.0`.
+
+### README
+
+- Explains why a chart renders as blank space without an interactive render mode, and how to set one.
+- New sections on choosing a chart type (including funnel and pyramid) and on updating a chart with new data. The
+  update example calls `StateHasChanged()` before `UpdateSeriesAsync` after assigning a new list; without it the
+  chart redraws the previous data.
+- The licensing section now states that the bundled ApexCharts.js is dual licensed: free under the Community
+  License for organizations under $2 million USD in annual revenue, budget or funding, and paid at or above that.
 
 ## v8.0.0
 
