@@ -1,5 +1,15 @@
 # Release notes
 
+## Unreleased
+
+### ⚠️ Blazor-ApexCharts-MAUI targets .NET 10
+
+- `Blazor-ApexCharts-MAUI` now targets `net10.0-android`, `net10.0-ios`, `net10.0-maccatalyst` and
+  `net10.0-windows10.0.19041.0` (was `net9.0-*`), and depends on `Microsoft.Maui.Controls` 10.0.0 or later.
+  Microsoft has ended support for .NET 9 MAUI, and SDK 11 refuses to build its targets (`NETSDK1202`).
+- A .NET 9 MAUI app can stay on 8.0.0, the last version built for .NET 9. To upgrade, move the app to .NET 10 MAUI.
+- `Blazor-ApexCharts` itself is unchanged and still targets `net8.0`, `net9.0` and `net10.0`.
+
 ## v8.0.0
 
 Bundles ApexCharts.js 8.8.1 (was 6.5.0). The core moves up two major versions, some of its defaults change what a
