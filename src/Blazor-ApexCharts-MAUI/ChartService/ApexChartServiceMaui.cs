@@ -66,6 +66,7 @@ internal class ApexChartServiceMaui : IApexChartService
 		locales.Add("az", new LocaleResource { Name = "az", Language = "Azerbaijani" });
 		locales.Add("be-cyrl", new LocaleResource { Name = "be-cyrl", Language = "Belarusian (Cyrillic)" });
 		locales.Add("be-latn", new LocaleResource { Name = "be-latn", Language = "Belarusian (Latin)" });
+		locales.Add("bn", new LocaleResource { Name = "bn", Language = "Bengali" });
 		locales.Add("ca", new LocaleResource { Name = "ca", Language = "Catalan" });
 		locales.Add("cs", new LocaleResource { Name = "cs", Language = "Czech" });
 		locales.Add("da", new LocaleResource { Name = "da", Language = "Danish" });
@@ -102,6 +103,7 @@ internal class ApexChartServiceMaui : IApexChartService
 		locales.Add("sk", new LocaleResource { Name = "sk", Language = "Slovak" });
 		locales.Add("sl", new LocaleResource { Name = "sl", Language = "Slovenian" });
 		locales.Add("sq", new LocaleResource { Name = "sq", Language = "Albanian" });
+		locales.Add("tg", new LocaleResource { Name = "tg", Language = "Tajik" });
 		locales.Add("th", new LocaleResource { Name = "th", Language = "Thai" });
 		locales.Add("tr", new LocaleResource { Name = "tr", Language = "Turkish" });
 		locales.Add("uk", new LocaleResource { Name = "uk", Language = "Ukrainian" });
