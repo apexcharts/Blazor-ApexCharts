@@ -239,12 +239,12 @@ Apex Chart options are available in the `ApexChartOptions` class that can be pas
 ## Premium Features & Licensing
 The Blazor-ApexCharts wrapper is MIT licensed. The ApexCharts.js library it bundles and loads for you has its own dual license, which applies to any app that uses this package:
 
-- **Community License (free)** for individuals, non-profits, educators and organizations whose annual revenue, operating budget or funding is under $2 million USD.
-- **Commercial License (paid)** for organizations at or above $2 million USD.
+- **Community License (free)** for individuals, non-profits, educators and organizations whose annual revenue, operating budget, funding or equivalent financial resources are under $1 million USD from February 1, 2027 ($2 million USD until then).
+- **Commercial License (paid)** for organizations at or above $1 million USD from February 1, 2027 ($2 million USD until then).
 
-The [ApexCharts.js license](https://github.com/apexcharts/apexcharts.js/blob/main/LICENSE.md) has the full terms, including when the OEM license applies, and [apexcharts.com/pricing](https://apexcharts.com/pricing/) lists the plans.
+The new threshold applies to every version of ApexCharts.js, including the ones bundled by earlier Blazor-ApexCharts releases. The [ApexCharts.js license](https://github.com/apexcharts/apexcharts.js/blob/main/LICENSE.md) has the full terms, including when the OEM license applies, and [apexcharts.com/pricing](https://apexcharts.com/pricing/) lists the plans.
 
-ApexCharts 6.0 introduced a set of premium interaction modules: history (undo/redo), perspectives (shareable view state), link (crossfilter / linked views), ink (draggable annotations), measure (delta ruler), contextMenu (point actions) and storyboard (scroll-driven views). These are part of the Premium plan. Every other chart type and option works without a license key and never shows a watermark. The key only controls the watermark; the revenue threshold above applies either way.
+ApexCharts 6.0 introduced a set of premium interaction modules: history (undo/redo), perspectives (shareable view state), link (crossfilter / linked views), ink (draggable annotations), measure (delta ruler), contextMenu (point actions) and storyboard (scroll-driven views). These are part of the Premium plan. Every other chart type and option works without a license key and never shows a watermark. A key controls only the watermark and the keyless console line (see Community key below); the revenue threshold above applies either way.
 
 The premium modules work fully in **trial mode**, but a chart that uses one shows an unobtrusive `APEXCHARTS` watermark until a valid license key is applied. One license key works across every Apex product (apexcharts, apexgantt, apextree, apexsankey and the rest), and it is validated offline (no network call).
 
@@ -279,10 +279,16 @@ You can also apply or change a key at runtime through the service; a late valid 
 await ChartService.SetLicenseAsync("APEX-your-license-key");
 ```
 
-Without any key, `AddApexCharts()` still works; premium features simply render watermarked.
+Without any key, `AddApexCharts()` still works; premium features render watermarked, and a production page logs the console line described below.
+
+### Community key
+
+From Blazor-ApexCharts 8.2.0 (which bundles ApexCharts.js 8.11.0), a production page that renders a chart with no license key logs one line in the browser console. Nothing on the page changes. From ApexCharts.js 9.0, which a future Blazor-ApexCharts major will bundle, a keyless production page shows a small ApexCharts badge. Any license key, set in any of the ways above, keeps the console quiet and removes the badge.
+
+If you qualify for the Community License, get a free Community key (valid for one year) at [apexcharts.com/community-key](https://apexcharts.com/community-key/) and set it with `LicenseKey` in `AddApexCharts` or `AddApexChartsMaui`.
 
 ## Ignite UI Theming
-From Blazor-ApexCharts 8.0.0 (which bundles ApexCharts.js 8.8.1), charts can follow the Ignite UI theme on the page: the series palette, text, gridlines, the tooltip, the font, light or dark. It is an add-on, it is free, and it needs no license key. Turn it on in the chart service:
+From Blazor-ApexCharts 8.0.0 (which bundles ApexCharts.js 8.8.1), charts can follow the Ignite UI theme on the page: the series palette, text, gridlines, the tooltip, the font, light or dark. It is an add-on and needs no extra license key. Turn it on in the chart service:
 ```razor
 services.AddApexCharts(e =>
 {
