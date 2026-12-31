@@ -1,5 +1,37 @@
 # Release notes
 
+## v8.2.0
+
+Bundles ApexCharts.js 8.11.0 (was 8.8.1). The C# API is unchanged. A production page that renders a chart without a
+license key now logs one console line; nothing on the page changes. I recommend setting a key now: a free Community key
+is at [apexcharts.com/community-key](https://apexcharts.com/community-key/).
+
+### License key and the console line
+
+- A keyless chart on a production host logs one line in the browser console about 2 seconds after the first render.
+  It stays quiet on development hosts (localhost, `*.local`, `*.test`), when a key is set within those 2 seconds, and
+  while a trial watermark shows.
+- From ApexCharts.js 9.0 (due February 2, 2027, in a future Blazor-ApexCharts major), keyless production pages show a
+  small ApexCharts badge. Any license key removes it.
+- Set a key with `AddApexCharts(o => o.LicenseKey = "...")` (also `AddApexChartsMaui`), `Chart.License` on one chart,
+  or `ChartService.SetLicenseAsync`. See Community key in the README.
+- A .NET MAUI app runs on a non-development host, so it logs the line until a key is set.
+
+### License threshold
+
+- The Community License threshold for the bundled ApexCharts.js is $1 million USD in annual revenue, operating budget,
+  funding or equivalent financial resources from February 1, 2027, for every version ($2 million USD until January 31,
+  2027). The README states the dated threshold. The Blazor-ApexCharts wrapper itself stays MIT licensed.
+
+### From ApexCharts.js 8.9 to 8.11
+
+- Data strings (series names, categories, labels) render as text in the legend, tooltips and exports, never as HTML.
+  HTML your formatters return still renders. CSV export quotes cells and prefixes formula starts with `'`.
+- Stacked area and line series with a `Group` stack per group, as stacked bars do.
+- An OEM license key unlocks the premium features.
+- Under the Ignite UI Fluent and Indigo themes, series take colours from palettes made for those themes.
+- New Bengali (`bn`) and Tajik (`tg`) locales, listed in `LocaleResources`.
+
 ## v8.1.0
 
 Moves `Blazor-ApexCharts-MAUI` to .NET 10. The `Blazor-ApexCharts` library code is the same as in 8.0.0; its
